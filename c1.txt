@@ -1,1 +1,7 @@
+<<<<<<< HEAD
 devoops
+=======
+AIML
+CSE
+IT
+>>>>>>> fb
